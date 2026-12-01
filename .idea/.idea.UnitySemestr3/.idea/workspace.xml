@@ -11,15 +11,23 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="8381df63-eeee-49e1-9c3f-cd84f1e1630c" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Calculator/CalculationFormulaSO.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Calculator/CalculationFormulaSO.cs.meta" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Calculator/CalculatorSO.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Calculator/CalculatorSO.cs.meta" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Calculator/s_CalculatorStringToResult.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Calculator/s_CalculatorStringToResult.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/DesignPatterns/BaseEnemy.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/DesignPatterns/BaseEnemy.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/DesignPatterns/Enemy.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/DesignPatterns/Enemy/SinEnemy.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/DesignPatterns/Enemy/SinEnemy.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/DesignPatterns/EnemyPool.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/DesignPatterns/EnemyPool.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/DesignPatterns/EnemySO.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/DesignPatterns/EnemySO.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/DesignPatterns/FabricEnemy.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/DesignPatterns/FabricEnemy.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/DesignPatterns/IMover.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/DesignPatterns/IMover.cs.meta" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.UnitySemestr3/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.UnitySemestr3/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Calculator/Calculator.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Calculator/Calculator.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/SpaceInveidors/Bullet/Bullet.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/SpaceInveidors/Bullet/Bullet.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Fonts &amp; Materials/LiberationSans SDF - Fallback.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Fonts &amp; Materials/LiberationSans SDF - Fallback.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/EditorBuildSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/EditorBuildSettings.asset" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -29,16 +37,34 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Gog-2&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Gog-2/UnitySemestr3.git&quot;,
+    &quot;accountId&quot;: &quot;a851f60e-f22e-4719-8fec-8de136b75116&quot;
+  }
+}</component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/5a41d6b7189842eca409fd0b1c3e3dcf17bf78/3f/013c4118/DivideByZeroException.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/5a41d6b7189842eca409fd0b1c3e3dcf17bf78/5f/0193ef40/NumberStyles.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/5a41d6b7189842eca409fd0b1c3e3dcf17bf78/5f/57cb192a/Stack`1.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Calculator/CalculationFormulaSO.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Calculator/CalculationHolder.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Calculator/CalculatorSO.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Calculator/s_CalculatorStringToResult.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/CustomInspector/Editor/SOAudioEditor.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/CustomInspector/SO_Audio.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/DesignPatterns/BaseEnemy.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/DesignPatterns/Enemy/SinEnemy.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/DesignPatterns/EnemyPool.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/DesignPatterns/EnemySO.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/DesignPatterns/FabricEnemy.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/DesignPatterns/IMover.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/DesignPatterns/MoveStratagy.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/MonoBeheviorKT/Trap/Trap.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Nuclear_reactor/Coins/CoinPool.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Nuclear_reactor/Coins/CoinService.cs" root0="FORCE_HIGHLIGHTING" />
@@ -75,61 +101,61 @@
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="3.2106882855737214E-5" />
-      <entry key="MS500" value="0.1924384147629041" />
-      <entry key="S2" value="1.10407873561544" />
-      <entry key="S5" value="1.5758120534195694" />
-      <entry key="S10" value="1.7750675092566008" />
-      <entry key="S30" value="1.9247475749508909" />
-      <entry key="S60" value="2.035644497742873" />
-      <entry key="M2" value="2.4682303461299244" />
-      <entry key="M5" value="7.449253190976317" />
-      <entry key="M10" value="27.888296114198145" />
-      <entry key="M15" value="52.93854253407486" />
-      <entry key="M30" value="126.71280966065555" />
-      <entry key="H1" value="258.21169386167855" />
-      <entry key="H2" value="438.31380881983534" />
-      <entry key="H4" value="607.9386322010839" />
-      <entry key="D1" value="827.0603089811208" />
-      <entry key="W1" value="874.7136270532118" />
+      <entry key="MS100" value="8.37114379249809E-8" />
+      <entry key="MS500" value="0.03841996460170565" />
+      <entry key="S2" value="0.44273029433158817" />
+      <entry key="S5" value="0.7218645191532485" />
+      <entry key="S10" value="0.84962610550362" />
+      <entry key="S30" value="0.9471293233331309" />
+      <entry key="S60" value="0.9732062934211516" />
+      <entry key="M2" value="0.9898850371293664" />
+      <entry key="M5" value="2.0135768069882976" />
+      <entry key="M10" value="9.876529498454055" />
+      <entry key="M15" value="21.296033212418212" />
+      <entry key="M30" value="57.91248778765091" />
+      <entry key="H1" value="138.59663544820896" />
+      <entry key="H2" value="312.27401493294883" />
+      <entry key="H4" value="555.5843737279318" />
+      <entry key="D1" value="988.2143668979785" />
+      <entry key="W1" value="1099.9335703007223" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.000000036257696" />
-      <entry key="S60" value="1.0004579943471776" />
-      <entry key="M2" value="1.0664653884422508" />
-      <entry key="M5" value="3.1791071615892177" />
-      <entry key="M10" value="10.774364684968436" />
-      <entry key="M15" value="18.968948302749858" />
-      <entry key="M30" value="39.7609545255221" />
-      <entry key="H1" value="71.87788425637224" />
-      <entry key="H2" value="113.33771068418051" />
-      <entry key="H4" value="151.6061332258948" />
-      <entry key="D1" value="200.55871765175672" />
-      <entry key="W1" value="211.15822678040527" />
+      <entry key="MS100" value="1.0000000002280391" />
+      <entry key="MS500" value="1.0117923903790669" />
+      <entry key="S2" value="1.329534175987602" />
+      <entry key="S5" value="1.6414461233573792" />
+      <entry key="S10" value="1.8009033171097366" />
+      <entry key="S30" value="1.9286672830301583" />
+      <entry key="S60" value="1.9645002115057553" />
+      <entry key="M2" value="2.0325834409954093" />
+      <entry key="M5" value="3.093863218708524" />
+      <entry key="M10" value="7.757935047760599" />
+      <entry key="M15" value="13.715514167780032" />
+      <entry key="M30" value="30.564307685898374" />
+      <entry key="H1" value="59.88403702683439" />
+      <entry key="H2" value="110.60972224216053" />
+      <entry key="H4" value="174.5200852088361" />
+      <entry key="D1" value="282.0124988145593" />
+      <entry key="W1" value="309.1451787250891" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.323481679896272E-4" />
-      <entry key="MS500" value="0.26219680434353954" />
-      <entry key="S2" value="1.4620354790901613" />
-      <entry key="S5" value="2.2227813451742917" />
-      <entry key="S10" value="2.5767120913652075" />
-      <entry key="S30" value="2.852998708379953" />
-      <entry key="S60" value="2.998552563640836" />
-      <entry key="M2" value="3.5120962382828886" />
-      <entry key="M5" value="10.591471453542615" />
-      <entry key="M10" value="38.59610032100487" />
-      <entry key="M15" value="71.83031618034116" />
-      <entry key="M30" value="166.39505152794362" />
-      <entry key="H1" value="330.0185389921417" />
-      <entry key="H2" value="551.5946559495464" />
-      <entry key="H4" value="759.5062378266696" />
-      <entry key="D1" value="1027.610421414267" />
-      <entry key="W1" value="1085.8705564992958" />
+      <entry key="MS100" value="2.7850699460863615E-4" />
+      <entry key="MS500" value="0.2069872005930324" />
+      <entry key="S2" value="1.1547437080335972" />
+      <entry key="S5" value="1.9721891702060739" />
+      <entry key="S10" value="2.416396208992465" />
+      <entry key="S30" value="2.787148519985613" />
+      <entry key="S60" value="2.891892598364218" />
+      <entry key="M2" value="2.9987482283218845" />
+      <entry key="M5" value="5.092462081796621" />
+      <entry key="M10" value="17.611312776636687" />
+      <entry key="M15" value="34.980444842308025" />
+      <entry key="M30" value="88.43419434944119" />
+      <entry key="H1" value="198.43193503115444" />
+      <entry key="H2" value="422.83425256728617" />
+      <entry key="H4" value="730.0634845923602" />
+      <entry key="D1" value="1270.2154056020208" />
+      <entry key="W1" value="1409.076943420268" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
