@@ -58,14 +58,14 @@ namespace SpaceInveidors.Bullet
         {
             if (_released || other == null) return;
             
-            if (other.TryGetComponent<Bullet>(out Bullet otherBullet))
+            if (other.TryGetComponent(out Bullet otherBullet))
             {
                 otherBullet.Despawn();
                 Despawn();
                 return;
             }
             
-            if (other.TryGetComponent<IDamage>(out IDamage damageable))
+            if (other.TryGetComponent(out IDamage damageable))
             {
                 damageable.ApplyDamage(_damage);
                 Despawn();
