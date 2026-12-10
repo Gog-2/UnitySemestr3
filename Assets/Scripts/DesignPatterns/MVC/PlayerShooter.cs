@@ -33,7 +33,7 @@ namespace DesignPatterns.MVC
 
         public void Shoot(CancellationToken token)
         {
-            if (!_canShoot || _bulletProvider == null || _shootPoint == null)
+            if (!_canShoot)
             {
                 return;
             }

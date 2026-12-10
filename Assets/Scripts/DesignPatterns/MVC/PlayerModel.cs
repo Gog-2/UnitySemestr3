@@ -21,27 +21,21 @@ namespace DesignPatterns.MVC
 
         public void TakeDamage(int damage)
         {
-            if (IsDead)
+            if (IsDead) 
             {
                 return;
             }
 
             Health -= damage;
 
-            if (Health < 0)
-            {
-                Health = 0;
-            }
 
             HealthChanged?.Invoke(Health, MaxHealth);
-
-            if (Health > 0)
+            
+            if (Health <= 0)
             {
-                return;
+                IsDead = true;
+                Dead?.Invoke();
             }
-
-            IsDead = true;
-            Dead?.Invoke();
         }
     }
 }

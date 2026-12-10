@@ -11,7 +11,7 @@ namespace DesignPatterns
         {
             BaseEnemy enemy = other.GetComponent<BaseEnemy>();
 
-            if (enemy == null || !enemy.IsAlive)
+            if (!enemy.IsAlive)
             {
                 return;
             }
