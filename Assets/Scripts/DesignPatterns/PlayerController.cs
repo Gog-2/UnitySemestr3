@@ -84,11 +84,6 @@ namespace DesignPatterns
 
         private void OnShootPerformed(InputAction.CallbackContext context)
         {
-            if (_model.IsDead)
-            {
-                return;
-            }
-
             _shooter.Shoot(_destroyToken);
         }
 

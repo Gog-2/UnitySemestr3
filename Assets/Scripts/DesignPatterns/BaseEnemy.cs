@@ -52,13 +52,12 @@ namespace DesignPatterns
 
             _health -= damage;
 
-            if (_health > 0)
+            if (_health <= 0)
             {
-                OnDamaged(damage);
+                Kill();
                 return;
             }
-
-            Kill();
+            OnDamaged(damage);
         }
 
         public void Kill()
